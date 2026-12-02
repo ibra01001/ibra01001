@@ -1,5 +1,10 @@
 <h1 align="center" style="font-weight:300;letter-spacing:-2px;">[ ibrahim remili ]</h1>
-<p align="center">full-stack developer · algeria</p>
+<p align="center">
+  <img width="220" height="231" alt="image" src="https://github.com/user-attachments/assets/1f5dd697-f58b-4110-8235-4a8b0794fede" />
+</p>
+
+
+<p align="center">BINGO BANGO BONGO</p>
 
 ---
 
